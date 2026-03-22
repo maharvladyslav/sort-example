@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Example sort method</title>
+    <link rel="stylesheet" href="./src/css/index.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="movie-page">
+        <div class="filter">
+          <label for="movieFilter">Сортувати:</label>
+          <select name="movie" id="movieFilter">
+            <option value="title-asc">Назва (А-Я)</option>
+            <option value="title-desc">Назва (Я-А)</option>
+            <option value="year-asc">Рік (старі → нові)</option>
+            <option value="year-desc">Рік (нові → старі)</option>
+            <option value="rating-asc">Рейтинг (низький → високий)</option>
+            <option value="rating-desc">Рейтинг (високий → низький)</option>
+          </select>
+        </div>
+        <div class="movie-container"></div>
+      </div>
+    </div>
+
+    <script src="./src/js/index.js" type="module"></script>
+  </body>
+</html>
